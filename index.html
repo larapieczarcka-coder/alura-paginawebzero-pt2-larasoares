@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +8,10 @@
          header{
             background-color:blueviolet;
             color:black;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
          }
          main{
              background-color: rgb(211, 43, 172);
@@ -31,6 +35,10 @@
          }
          .artigo-autor{
             font-weight: bold;
+         }
+         .direitos{
+            text-align: center;
+            color: deeppink;
          }
     </style>
 </head>
@@ -71,9 +79,17 @@
         
     </main>
     <footer>
-        
+ <p class="direitos" >Os direitos estão reservados a Lara Soares</p>    
     </footer>
 </body>
+<script> 
+const botoes = document.querySelectorAll("button");
+
+botoes.forEach(function (botao){
+    let curtiu = false;
+    botao.addEventListener("clik", botaoClicado);
+}
+</script>
 </html>
 
 
